@@ -11,7 +11,8 @@ export const Content=styled.div`
     width:100%;
     max-width:400px;
     margin:30px;
-    background: #fff;
+    background: #000;
     border-radius:4px;
+    border: 1px dashed #8888;
     padding:20px;
 `;
